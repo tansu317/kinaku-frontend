@@ -1,0 +1,23 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /
+
+    RewriteRule ^apa-itu-neuropati-perifer/?$ /edukasi/neuropati-perifer [R=301,L]
+    RewriteRule ^gejala-dan-tanda-awal/?$ /edukasi/gejala-dan-tanda-awal [R=301,L]
+    RewriteRule ^pencegahan-dan-manajemen/?$ /edukasi/pencegahan-dan-manajemen [R=301,L]
+    RewriteRule ^gejalaneuropati/?$ /monitoring/gejala-neuropati [R=301,L]
+    RewriteRule ^fungsikaki/?$ /monitoring/fungsi-kaki [R=301,L]
+    RewriteRule ^latihan-otot-dan-pergelangan-kaki-terhadap-fungsional-sirkulasi-perifer-neuropati/?$ /artikel/latihan-otot-dan-pergelangan-kaki [R=301,L]
+    RewriteRule ^gaya-hidup-sehat-menyeluruh-untuk-kesehatan-saraf/?$ /artikel/gaya-hidup-sehat-saraf [R=301,L]
+    RewriteRule ^jaga-kaki-anda-perawatan-rutin-untuk-mencegah-neuropati/?$ /artikel/perawatan-kaki [R=301,L]
+    RewriteRule ^hey-you/?$ /artikel/kendalikan-gula-darah [R=301,L]
+    RewriteRule ^tentang-program/$ /tentang-program [R=301,L]
+    RewriteRule ^monitoring/$ /monitoring [R=301,L]
+    RewriteRule ^testimoni/$ /testimoni [R=301,L]
+    RewriteRule ^kontak/$ /kontak [R=301,L]
+
+    RewriteRule ^index\.html$ - [L]
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule . /index.html [L]
+</IfModule>

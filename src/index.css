@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #1f7a4d;
+  --color-primary-dark: #165c3a;
+  --color-accent: #d86a1f;
+  --color-ink: #1b1f29;
+  --color-muted: #5c6570;
+  --color-surface: #ffffff;
+  --color-surface-muted: #f6f7f4;
+  --color-line: #e4e7e2;
+  --color-danger: #9f2d2d;
+  --color-warning: #9a6700;
+  --color-success: #1f7a4d;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--color-surface);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+.hero-photo {
+  animation: hero-drift 18s ease-out both;
+}
+
+.intro-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  background: #123524;
+  color: white;
+  text-align: center;
+  transition: opacity 0.7s ease, visibility 0.7s ease;
+}
+
+.intro-overlay.intro-leave {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.intro-kicker {
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  opacity: 0;
+  animation: rise 0.8s ease 0.15s both;
+}
+
+.intro-name {
+  margin: 0.4rem 0 0;
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(4.2rem, 12vw, 8rem);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.intro-name span {
+  display: inline-block;
+  opacity: 0;
+  animation: rise 0.55s ease both;
+}
+
+.intro-line {
+  margin-top: 0.5rem;
+  opacity: 0;
+  animation: rise 0.8s ease 1.3s both;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.brand-loading {
+  position: fixed;
+  inset: 0;
+  z-index: 70;
+  display: grid;
+  place-items: center;
+  background: #123524;
+  color: white;
+  text-align: center;
+}
+
+.brand-name {
+  margin: 0;
+  font-family: "Great Vibes", cursive;
+  font-size: clamp(3.4rem, 10vw, 6.4rem);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.brand-name span {
+  display: inline-block;
+  opacity: 0;
+  animation: brand-write 1.8s ease infinite;
+}
+
+@keyframes brand-write {
+  0% {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  18%,
+  68% {
+    opacity: 1;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes hero-drift {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal,
+  .hero-photo,
+  .intro-name span,
+  .intro-kicker,
+  .intro-line,
+  .brand-name span {
+    animation: none;
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
