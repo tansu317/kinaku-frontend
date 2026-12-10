@@ -7,7 +7,7 @@
     RewriteRule ^pencegahan-dan-manajemen/?$ /edukasi/pencegahan-dan-manajemen [R=301,L]
     RewriteRule ^gejalaneuropati/?$ /monitoring/gejala-neuropati [R=301,L]
     RewriteRule ^fungsikaki/?$ /monitoring/fungsi-kaki [R=301,L]
-    RewriteRule ^latihan-otot-dan-pergelangan-kaki-terhadap-fungsional-sirkulasi-perifer-neuropati/?$ /artikel/latihan-otot-dan-pergelangan-kaki [R=301,L]
+    RewriteRule ^latihan-otot-dan-pergelangan-kaki-terhadap-fungsional-sirkulasi-perifer-neuropati/?$ /latihan-kaki [R=301,L]
     RewriteRule ^gaya-hidup-sehat-menyeluruh-untuk-kesehatan-saraf/?$ /artikel/gaya-hidup-sehat-saraf [R=301,L]
     RewriteRule ^jaga-kaki-anda-perawatan-rutin-untuk-mencegah-neuropati/?$ /artikel/perawatan-kaki [R=301,L]
     RewriteRule ^hey-you/?$ /artikel/kendalikan-gula-darah [R=301,L]

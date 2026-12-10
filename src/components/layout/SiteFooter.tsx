@@ -6,9 +6,14 @@ export function SiteFooter() {
     <footer className="mt-16 border-t border-line bg-ink text-white">
       <Container className="grid gap-10 py-12 md:grid-cols-3">
         <div>
-          <p className="font-display text-lg font-bold">Kinaku</p>
+          <div className="flex items-center gap-3">
+            <span className="grid h-12 w-12 place-items-center rounded-full bg-white">
+              <img src="/brand/kinaku-icon.png" alt="" className="h-9 w-auto" />
+            </span>
+            <p className="font-display text-2xl font-extrabold tracking-wide">KINAKU</p>
+          </div>
           <p className="mt-3 text-sm leading-6 text-white/80">
-            Otot Kuat, Kaki Sehat: Solusi Neuropati Diabetes Online.
+            Keperawatan Integratif Neuropati dalam Asuhan Kaki Diabetik. Pendampingan digital oleh perawat Puskesmas.
           </p>
         </div>
         <div>

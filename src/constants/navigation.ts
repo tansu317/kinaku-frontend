@@ -9,7 +9,7 @@ export const mainNav = [
       { label: 'Artikel', to: '/artikel' },
     ],
   },
-  { label: 'Latihan Kaki', to: '/artikel/latihan-otot-dan-pergelangan-kaki' },
+  { label: 'Latihan Kaki', to: '/latihan-kaki' },
   { label: 'Monitoring', to: '/monitoring' },
   { label: 'Puskesmas', to: '/puskesmas' },
   { label: 'Rekomendasi', to: '/rekomendasi' },

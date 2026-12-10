@@ -1,5 +1,35 @@
 import type { Article, EducationPage, Testimonial } from '../types/models.ts'
 
+export const kinakuFullName = 'Keperawatan Integratif Neuropati dalam Asuhan Kaki Diabetik'
+
+export const kinakuDescription =
+  'KINAKU (Keperawatan Integratif Neuropati dalam Asuhan Kaki Diabetik) merupakan inovasi pelayanan keperawatan berbasis teknologi digital yang dikembangkan untuk mendukung upaya promotif, preventif, dan mitigasi risiko neuropati perifer diabetik pada pasien Diabetes Melitus (DM) Tipe 2, khususnya di fasilitas pelayanan kesehatan tingkat pertama seperti Puskesmas. Website KINAKU dirancang sebagai media edukasi, pendampingan, dan pemantauan kesehatan kaki secara terintegrasi melalui pendekatan nurse-led self-management, yaitu pemberdayaan pasien dalam melakukan perawatan diri dengan bimbingan dan pendampingan perawat.'
+
+/**
+ * Tautan video latihan kaki. Isi dengan tautan YouTube (watch/embed/youtu.be)
+ * atau berkas video di folder public, misalnya '/media/latihan-kaki.mp4'.
+ */
+export const exerciseVideoUrl = ''
+
+export const exerciseSteps = [
+  {
+    title: 'Pemanasan',
+    body: 'Duduk tegak di kursi, kedua telapak kaki menapak lantai. Tarik napas pelan dan gerakkan jari kaki naik turun selama 1 menit.',
+  },
+  {
+    title: 'Rotasi pergelangan kaki',
+    body: 'Angkat satu kaki sedikit, putar pergelangan searah jarum jam 10 kali, lalu berlawanan arah 10 kali. Ulangi pada kaki lainnya.',
+  },
+  {
+    title: 'Pompa pergelangan kaki',
+    body: 'Tarik ujung kaki ke arah tubuh, tahan 3 detik, lalu dorong menjauh. Lakukan 10–15 kali untuk merangsang aliran darah.',
+  },
+  {
+    title: 'Angkat tumit dan jinjit',
+    body: 'Berpegangan pada sandaran kursi, angkat tumit perlahan, tahan sejenak, lalu turunkan. Lakukan 10 kali sesuai kemampuan.',
+  },
+]
+
 export const goals = [
   {
     title: 'Peningkatan Fungsi Kaki',
@@ -102,6 +132,7 @@ export const articles: Article[] = [
     excerpt:
       'Program latihan online untuk menjaga fungsi kaki, memperlancar sirkulasi, dan membantu mengendalikan gejala neuropati diabetes.',
     body: 'Latihan dinamis seperti rotasi pergelangan dan kontraksi otot membantu merangsang aliran darah ke ekstremitas bawah. Gerakan dan peregangan ringan yang dilakukan konsisten dapat membantu mengurangi nyeri, kesemutan, dan rasa kebas. Ikuti gerakan sesuai kemampuan dan hentikan bila muncul nyeri yang tidak biasa, lalu konsultasikan dengan tenaga kesehatan.',
+    image: '/brand/foot-exercise.jpg',
     published_at: '2025-07-21',
   },
   {
@@ -111,6 +142,7 @@ export const articles: Article[] = [
     excerpt:
       'Pencegahan neuropati perifer juga bergantung pada nutrisi, aktivitas, dan kebiasaan yang mendukung saraf.',
     body: 'Pastikan asupan vitamin dan mineral yang cukup, termasuk vitamin B12 dari sumber makanan atau suplemen bila direkomendasikan dokter. Batasi alkohol, berhenti merokok, kelola stres, dan tetap bergerak. Olahraga membantu mengendalikan gula darah sekaligus memperbaiki sirkulasi.',
+    image: '/brand/walk-field.jpg',
     published_at: '2025-07-16',
   },
   {
@@ -120,6 +152,7 @@ export const articles: Article[] = [
     excerpt:
       'Perawatan kaki setiap hari adalah pertahanan pertama terhadap luka yang dapat memburuk pada penderita diabetes.',
     body: 'Periksa seluruh permukaan kaki, termasuk sela jari dan telapak. Cuci dengan air hangat dan sabun lembut, lalu keringkan terutama di antara jari. Oleskan pelembap pada kulit yang kering, tetapi jangan di sela jari. Gunakan sepatu tertutup yang pas, dan potong kuku lurus ke depan. Bila perawatan kuku sulit, minta bantuan tenaga terlatih untuk penderita diabetes.',
+    image: '/brand/feet-walk.jpg',
     published_at: '2025-07-16',
   },
   {
@@ -129,6 +162,7 @@ export const articles: Article[] = [
     excerpt:
       'Gula darah tinggi yang berlangsung lama dapat merusak saraf, terutama di kaki dan tangan.',
     body: 'Kunci pencegahan adalah menjaga kadar gula darah dalam kisaran yang disepakati bersama dokter. Patuhi pola makan yang rendah gula sederhana, batasi karbohidrat olahan dan lemak jenuh, serta perbanyak serat dari buah, sayur, dan biji-bijian utuh. Tetap aktif bergerak sesuai kemampuan.',
+    image: '/brand/stretch.jpg',
     published_at: '2025-07-16',
   },
 ]

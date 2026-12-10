@@ -1,6 +1,6 @@
 import { useEffect } from 'react'
 import { useLoadingStore } from '../../stores/loadingStore.ts'
-import { SriSakinahText } from './SriSakinahText.tsx'
+import { KinakuText } from './KinakuText.tsx'
 
 export function BrandLoading() {
   const visible = useLoadingStore((state) => state.visible)
@@ -21,8 +21,13 @@ export function BrandLoading() {
   }
 
   return (
-    <div className="brand-loading" role="status" aria-live="polite" aria-label="Memuat Sri Sakinah">
-      <SriSakinahText />
+    <div className="brand-loading" role="status" aria-live="polite" aria-label="Memuat KINAKU">
+      <div>
+        <div className="loading-badge">
+          <img src="/brand/kinaku-icon.png" alt="" />
+        </div>
+        <KinakuText />
+      </div>
     </div>
   )
 }

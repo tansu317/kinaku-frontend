@@ -15,6 +15,7 @@ export type Article = {
   category: string
   excerpt: string
   body: string
+  image?: string
   published_at: string | null
 }
 

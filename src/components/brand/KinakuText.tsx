@@ -1,10 +1,10 @@
-const letters = 'Sri Sakinah'.split('')
+const letters = 'KINAKU'.split('')
 
 type Props = {
   variant?: 'intro' | 'loading'
 }
 
-export function SriSakinahText({ variant = 'loading' }: Props) {
+export function KinakuText({ variant = 'loading' }: Props) {
   const intro = variant === 'intro'
 
   return (
@@ -12,9 +12,9 @@ export function SriSakinahText({ variant = 'loading' }: Props) {
       {letters.map((letter, index) => (
         <span
           key={`${letter}-${index}`}
-          style={{ animationDelay: `${intro ? 0.25 + index * 0.06 : index * 0.08}s` }}
+          style={{ animationDelay: `${intro ? 0.45 + index * 0.08 : index * 0.1}s` }}
         >
-          {letter === ' ' ? '\u00A0' : letter}
+          {letter}
         </span>
       ))}
     </p>

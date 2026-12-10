@@ -9,6 +9,7 @@ import { ArticleListPage, ArticlePage } from '../pages/ArticlePages.tsx'
 import { ContactPage } from '../pages/ContactPage.tsx'
 import { EducationPage } from '../pages/EducationPage.tsx'
 import { HomePage } from '../pages/HomePage.tsx'
+import { LatihanKakiPage } from '../pages/LatihanKakiPage.tsx'
 import { LoginPage } from '../pages/LoginPage.tsx'
 import { MonitoringPage } from '../pages/MonitoringPage.tsx'
 import { PuskesmasDetailPage } from '../pages/PuskesmasDetailPage.tsx'
@@ -39,6 +40,7 @@ export function AppRouter() {
       <Route element={<PublicLayout />}>
         <Route index element={<HomePage />} />
         <Route path="tentang-program" element={<AboutPage />} />
+        <Route path="latihan-kaki" element={<LatihanKakiPage />} />
         <Route path="edukasi/:slug" element={<EducationPage />} />
         <Route path="artikel" element={<ArticleListPage />} />
         <Route path="artikel/:slug" element={<ArticlePage />} />
